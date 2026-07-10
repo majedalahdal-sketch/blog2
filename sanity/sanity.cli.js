@@ -6,4 +6,8 @@ export default defineCliConfig({
     dataset: 'production',
   },
   studioHost: 'majed-blog2',
+  deployment: {
+    appId: 'yimnarzd0zm7kzg2uo6qi6re',
+    autoUpdates: true,
+  },
 })
